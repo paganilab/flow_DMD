@@ -5,7 +5,7 @@ This repository contains the code used to generate figure S18 from Torrente Y. e
 the file env/conda_requirements.txt contains specification to reproduce the analytical environment and install all required software.
 
 ## Data
-data associated with this repository can be downloaded from zenodo, DOI: 10.5281/zenodo.25565692
+data associated with this repository can be downloaded from zenodo, DOI: [10.5281/zenodo.25565692](https://zenodo.org/records/25565692)
 
 ## Script/notebooks
 these folders contains
